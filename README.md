@@ -8,5 +8,8 @@ This is a simple single-page CV project built using HTML and CSS.
 - Responsive layout
 - Education, skills, and career sections
 
+## Project URL
+https://roadmap.sh/projects/single-page-cv
+
 ## Author
 Med Boss
